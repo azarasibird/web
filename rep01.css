@@ -1,1 +1,267 @@
 
+/* =========================
+   基本設定
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family:
+    "Noto Sans JP",
+    "Yu Gothic",
+    sans-serif;
+
+  background: #f5f5fa;
+  color: #34364f;
+
+  line-height: 1.9;
+  letter-spacing: 0.04em;
+
+  padding: 0 20px;
+}
+
+
+/* =========================
+   ヘッダー
+========================= */
+
+.header {
+  max-width: 1000px;
+  margin: 60px auto 45px;
+
+  padding: 55px 60px;
+
+  background: linear-gradient(
+    135deg,
+    #e7e8f6,
+    #f1f0fa
+  );
+
+  border-radius: 24px;
+  border: 1px solid #e1e2f0;
+}
+
+.header h1 {
+  font-size: clamp(22px, 4vw, 34px);
+  font-weight: 700;
+  line-height: 1.5;
+
+  margin-bottom: 18px;
+}
+
+.header div {
+  font-size: 14px;
+  color: #777991;
+}
+
+
+/* =========================
+   メインコンテンツ
+========================= */
+
+.1week {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* 第1週目 */
+
+.1week h2 {
+  max-width: 1000px;
+  margin: 0 auto 25px;
+
+  font-size: 25px;
+  font-weight: 700;
+
+  padding-left: 16px;
+  border-left: 5px solid #a2a6ce;
+}
+
+
+/* =========================
+   各実習ブロック
+========================= */
+
+.1week > div {
+  max-width: 1000px;
+  margin: 25px auto;
+
+  padding: 35px 40px;
+
+  background: #ffffff;
+
+  border: 1px solid #e9e9f1;
+  border-radius: 18px;
+
+  box-shadow:
+    0 5px 20px rgba(50, 50, 90, 0.04);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* カードを少し浮かせる */
+
+.1week > div:hover {
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 12px 30px rgba(50, 50, 90, 0.09);
+}
+
+
+/* =========================
+   見出し
+========================= */
+
+.1week h3 {
+  font-size: 20px;
+  font-weight: 700;
+
+  margin-bottom: 22px;
+  padding-bottom: 12px;
+
+  color: #454762;
+
+  border-bottom: 1px solid #ededf4;
+}
+
+
+/* =========================
+   画像
+========================= */
+
+.1week img {
+  display: block;
+
+  width: 60%;
+  height: auto;
+
+  margin: 25px auto;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   説明文
+========================= */
+
+.1week > div > div {
+  font-size: 15px;
+  line-height: 2.2;
+
+  color: #62647b;
+}
+
+/* 内容・感想の番号 */
+
+.1week > div > div {
+  overflow-wrap: anywhere;
+}
+
+
+/* =========================
+   リンク
+========================= */
+
+a {
+  color: #777db8;
+
+  text-decoration: none;
+
+  transition: 0.25s ease;
+}
+
+a:hover {
+  color: #424875;
+  text-decoration: underline;
+}
+
+
+/* =========================
+   各ページへのリンク
+========================= */
+
+.1week > div:last-child a {
+  display: inline-block;
+
+  padding: 8px 18px;
+  margin: 5px 0;
+
+  background: #f0f0fa;
+
+  border-radius: 8px;
+
+  color: #555a91;
+
+  transition: 0.25s ease;
+}
+
+.1week > div:last-child a:hover {
+  background: #e2e3f3;
+  transform: translateX(5px);
+}
+
+
+/* =========================
+   フッター
+========================= */
+
+.footer {
+  max-width: 1000px;
+
+  margin: 60px auto 20px;
+  padding: 25px;
+
+  text-align: center;
+
+  font-size: 12px;
+  color: #999aaf;
+
+  border-top: 1px solid #e3e3ed;
+}
+
+
+/* =========================
+   スマートフォン対応
+========================= */
+
+@media (max-width: 600px) {
+
+  body {
+    padding: 0 12px;
+  }
+
+  .header {
+    margin-top: 25px;
+    padding: 35px 25px;
+    border-radius: 18px;
+  }
+
+  .1week > div {
+    padding: 25px 20px;
+  }
+
+  .1week img {
+    width: 90%;
+  }
+
+  .1week h3 {
+    font-size: 18px;
+  }
+
+}
+
