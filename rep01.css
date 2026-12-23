@@ -34,19 +34,16 @@ body {
   margin: 60px auto 45px;
 
   padding: 55px 60px;
+  text-align: center;
 
-  background: linear-gradient(
-    135deg,
-    #e7e8f6,
-    #f1f0fa
-  );
+  background: #e7e8f6;
 
   border-radius: 24px;
   border: 1px solid #e1e2f0;
 }
 
 .header h1 {
-  font-size: clamp(22px, 4vw, 34px);
+  font-size: 34px;
   font-weight: 700;
   line-height: 1.5;
 
@@ -60,14 +57,14 @@ body {
 
 
 
-.1week {
+.week_one {
   max-width: 1000px;
   margin: 0 auto;
 }
 
-/* 第1週目 */
 
-.1week h2 {
+
+.week_one h2 {
   max-width: 1000px;
   margin: 0 auto 25px;
 
@@ -81,7 +78,7 @@ body {
 
 
 
-.1week > div {
+.week_one > div {
   max-width: 1000px;
   margin: 25px auto;
 
@@ -95,23 +92,13 @@ body {
   box-shadow:
     0 5px 20px rgba(50, 50, 90, 0.04);
 
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
+
 }
 
 
 
-.1week > div:hover {
-  transform: translateY(-4px);
 
-  box-shadow:
-    0 12px 30px rgba(50, 50, 90, 0.09);
-}
-
-
-
-.1week h3 {
+.week_one h3 {
   font-size: 20px;
   font-weight: 700;
 
@@ -125,7 +112,7 @@ body {
 
 
 
-.1week img {
+.week_one img {
   display: block;
 
   width: 60%;
@@ -135,23 +122,20 @@ body {
 
   border-radius: 12px;
 
-  box-shadow:
-    0 5px 18px rgba(0, 0, 0, 0.08);
 }
 
 
 
 
-.1week > div > div {
+.week_one > div > div {
   font-size: 15px;
   line-height: 2.2;
 
   color: #62647b;
 }
 
-/* 内容・感想の番号 */
 
-.1week > div > div {
+.week_one > div > div {
   overflow-wrap: anywhere;
 }
 
@@ -166,33 +150,31 @@ a {
   transition: 0.25s ease;
 }
 
-a:hover {
-  color: #424875;
-  text-decoration: underline;
-}
 
 
 
 
-.1week > div:last-child a {
-  display: inline-block;
-
-  padding: 8px 18px;
-  margin: 5px 0;
-
-  background: #f0f0fa;
+.week_one > div:last-child a {
 
   border-radius: 8px;
 
+  font-size: 20px;
+
   color: #555a91;
-
-  transition: 0.25s ease;
 }
 
-.1week > div:last-child a:hover {
-  background: #e2e3f3;
-  transform: translateX(5px);
+.cont
+{
+    font-size: 8px;
 }
+
+.in-cont
+{
+  font-size: 6px;
+}
+
+
+
 
 
 
@@ -200,16 +182,15 @@ a:hover {
 .footer {
   max-width: 1000px;
 
-  margin: 60px auto 20px;
-  padding: 25px;
+  border-top: 1px solid #e3e3ed;
 
-  text-align: center;
+    margin: 60px;
+  padding: 20px;
 
   font-size: 12px;
   color: #999aaf;
 
-  border-top: 1px solid #e3e3ed;
+
+text-align: center;
 }
-
-
 
