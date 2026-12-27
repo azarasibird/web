@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<!-- saved from url=(0070)blob:https://code4fukui.github.io/4bed6a21-04ce-442f-a319-967517c90722 -->
+<html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head><body>
+  
+  
+  <script>
+function message() {
+  if (message_Content.value === "") {
+    alert("内容を入力してください");
+  } else {
+    message_spase.innerText = message_Content.value;
+    alert("伝言をセットしました");
+  }
+}
+</script>
+
+  
+
+  
+  伝言板
+  <p id="message_spase">伝言はまだありません</p>
+
+
+    <input id="message_Content">
+      <button onclick="message();">
+        セット
+      </button><br>
+
+
+  
+
+
+</body></html>
