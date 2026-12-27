@@ -139,8 +139,15 @@ body {
   overflow-wrap: anywhere;
 }
 
+.week_one_kansou
+{
+  font-size: 14px;
+}
 
-
+.week_one_kansou_second
+{
+  font-size: 14px;
+}
 
 a {
   color: #777db8;
@@ -158,8 +165,6 @@ a {
 
   border-radius: 8px;
 
-  font-size: 20px;
-
   color: #555a91;
 }
 
@@ -170,7 +175,7 @@ a {
 
 .in-cont
 {
-  font-size: 6px;
+  font-size: 14px;
 }
 
 
